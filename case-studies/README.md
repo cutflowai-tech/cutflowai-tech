@@ -14,8 +14,9 @@ These writeups show the work behind private repositories without publishing prop
 | [Website and Brand System](WEBSITE-AND-BRAND.md) | Portfolio delivery, protected content operations, and reusable brand documentation | Private |
 | [Radian](RADIAN.md) | Product and technical planning for consolidated AI usage and budget visibility | Private, planning stage |
 | [Agent Team Management](AGENT-TEAM-MANAGEMENT.md) | Evolution of reusable multi-agent coordination with review gates | Current version public; earlier version private |
+| [Archives and Experiments](ARCHIVES-AND-EXPERIMENTS.md) | Honest labeling for backups and incomplete explorations | Private |
 
-Archive-only repositories and empty experiments are intentionally not presented as completed projects.
+Archive-only repositories and empty experiments are documented honestly rather than presented as completed projects.
 
 See [the privacy policy](../PRIVACY.md) for what these pages deliberately omit.
 
