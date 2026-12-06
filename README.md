@@ -18,7 +18,6 @@ I have four years of experience across workflow automation, technical operations
 ### Featured public projects
 
 - [Voice Monday MVP](https://github.com/cutflowai-tech/voice-monday-mvp) — a voice-assisted workflow connected to Monday.com, designed around structured actions and validation.
-- [Atlas V1](https://github.com/cutflowai-tech/atlas-v1) — an AI-assisted operational system with documented validation and distribution analysis.
 - [Waset Render Farm](https://github.com/cutflowai-tech/waset-render-farm) — a distributed media-processing concept and implementation designed for practical studio operations.
 - [Claude Team Manager 2.0](https://github.com/cutflowai-tech/claude-team-manager-2.0) — a reusable skill for coordinating isolated Claude Code and Codex workers with review and integration controls.
 - [Billy Mac Operator](https://github.com/cutflowai-tech/billy-mac-operator) — an experimental macOS automation project with a strong emphasis on explicit permissions and test coverage.

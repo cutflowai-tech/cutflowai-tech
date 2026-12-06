@@ -5,6 +5,7 @@ These writeups show the work behind private repositories without publishing prop
 | Case study | What it demonstrates | Source visibility |
 | --- | --- | --- |
 | [ARGUS](ARGUS.md) | Multimodal video review, request tracking, and evidence-based validation | Private |
+| [Atlas](ATLAS.md) | Operational intelligence, data provenance, and decision-gated analytics | Private |
 | [Waset Download Manager](WASET-DOWNLOAD-MANAGER.md) | Reliable file-delivery automation, queues, retries, and operational dashboards | Private |
 | [Grace](GRACE.md) | Read-only executive reporting, deterministic metrics, and bounded AI analysis | Private |
 | [Quotra](QUOTRA.md) | Network monitoring, status dashboards, and guarded operational alerts | Private |
